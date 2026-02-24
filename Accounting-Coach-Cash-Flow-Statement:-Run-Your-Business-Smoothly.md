@@ -1,6 +1,6 @@
 _**If you want to maintain sustainability in your business, it is quite important for your business to manage its cash cycle properly. There is need for a business to have enough cash to bridge the gap between receivables and payables. Efficient management of cash flow will prevent operational hiccups and support the business’s feasibility and growth. A cash flow statement will help a company’s financial health, liquidity, and long-term sustainability**_
 
-<img width="1600" height="1067" alt="image" src="https://github.com/user-attachments/assets/727d9826-0dca-4f87-a16f-6bb6efd14901" />
+![alt](https://public-files.gumroad.com/2snow5ux02c4kqnm5m6v8zmxxfxp)
 
 In this highly competitive business world, no business can run for a long time without proper understanding of cash flow. You should know a cash flow statement is really important for small business owners because it shows you exactly how much cash is available with you to keep your business running smoothly. It helps you identify trends in money management, prepare for future expenses, and also ensure you can cover day-to-day operations without any issue. _**[Accounting Coach Cash Flow Statement](https://cashflowmike.com/sample-cash-flow-statement-for-client-education/)**_ becomes necessary to manage cash flow in your business. It will show how you have spent your cash. The statement will portray detailed information about your business’s cash inflow and outflow. You can keep a track on the amount of money that flows in and out as a result of business handling.
 
