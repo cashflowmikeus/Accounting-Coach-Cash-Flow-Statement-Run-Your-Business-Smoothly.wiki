@@ -10,7 +10,7 @@ With benefits like increased productivity and cost savings, AI tools for account
 
 **Different Types of AI in Accounting**
 
-AI is not a single tool; however, it is a collection of technologies that solve different issues in accounting. It can detect fraud and read invoices; every AI brings a unique strength. Understanding the categories helps leaders to understand which technologies can shape the workflow today and which can pave the way for a more strategic. [_**Call Now**_](tel:2105600056) to discover the right AI accounting solution for your company.
+AI is not a single tool; however, it is a collection of technologies that solve different issues in accounting. It can detect fraud and read invoices; every AI brings a unique strength. Understanding the categories helps leaders to understand which technologies can shape the workflow today and which can pave the way for a more strategic. Call Now to discover the right AI accounting solution for your company.
 
 Different types of artificial intelligence applied to accounting:
 
