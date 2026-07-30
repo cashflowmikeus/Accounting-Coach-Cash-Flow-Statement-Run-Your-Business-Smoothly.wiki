@@ -39,7 +39,7 @@ Explore our _**[Advisor Platform](https://cashflowmike.com/clear-path-to-cash-ai
 
 **Better Decision-Making**
 
-An experienced fractional CFO brings an objective perspective to your business decisions. By analyzing your financial data with an unbiased approach and applying industry best practices, they provide strategic insights that help you make informed, confident decisions. Whether you're planning for growth, managing cash flow, or improving profitability, expert financial guidance can make all the difference. [Contact Us](https://cashflowmike.com/contact/) today to learn how our fractional CFO services can help your business achieve smarter financial outcomes.
+An experienced fractional CFO brings an objective perspective to your business decisions. By analyzing your financial data with an unbiased approach and applying industry best practices, they provide strategic insights that help you make informed, confident decisions. Whether you're planning for growth, managing cash flow, or improving profitability, expert financial guidance can make all the difference. _**[Contact Us](https://cashflowmike.com/contact/)**_ today to learn how our fractional CFO services can help your business achieve smarter financial outcomes.
 
 **Crisis Management**
 
